@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wilda Khamisah - Web Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navbar */
+        .wrap {
+            background-color: #97c0eb;
+            padding: 15px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border: 20px;
+        }
+
+        .wrap a {
+            text-decoration: none;
+            color: #fff;
+            margin: 0 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        
+
+        .wrap a:hover {
+            color: #1e2f97;
+        }
+
+        /* Profile Section */
+        .profile-head {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .profile-head img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #5461ce;
+        }
+
+        .profile-head h1 {
+            margin-top: 15px;
+            font-size: 24px;
+            color: #333;
+        }
+
+        .profile-head p {
+            font-size: 16px;
+            color: #4b5aaf;
+            width: 80%;
+            margin: 10px auto;
+            line-height: 1.5;
+        }
+
+        /* Overview */
+        .overview {
+            text-align: center;
+            color: rgb(78, 78, 235);
+            width: 80%;
+            margin: 30px auto;
+        }
+
+        .overview p {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* Container Box */
+        .container-box {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 40px auto 100px auto;
+            flex-wrap: wrap;
+            width: 80%;
+        }
+
+        .box {
+            border: 1px solid #5787ee;
+            padding: 20px;
+            width: 300px;
+            border-radius: 10px;
+            background: #f9faff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .box h3 {
+            text-align: center;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            color: #2e3a8c;
+        }
+
+        .box ul {
+            list-style-type: disc;
+            margin-left: 20px;
+            color: #333;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 12px;
+            border-top: 1px solid #ccc;
+            font-size: 14px;
+            color: #fff;
+            background-color: #97c0eb;
+            font-family: Arial, Helvetica, sans-serif;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+            left: 0;
+        }
+        .burger {
+                display: none;
+                font-size: 24px;
+                cursor: pointer;
+                text-align: justify;
+                color: white;
+
+            }
+        
+    
+        /* Responsive */
+        @media (max-width: 600px) {
+            .container-box {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .box {
+                width: 85%;
+            }
+
+            .navbar a {
+                display: inline-block;
+                margin: 8px;
+                font-size: 14px;
+            }
+
+            .profile-head p {
+                width: 90%;
+            }
+            nav .burger{
+                display: block;
+            }
+            nav a {
+                display: none;
+            }
+            nav {
+                flex-direction: column;
+            }
+            
+            nav.show a{
+                display: block;
+            }
+            
+        }
+    </style>
+</head>
+
+<body> <!-- Navbar -->
+    <div class="wrap">
+        <nav id="menu-burger"> 
+            <div class="burger" onclick="toggleMenu()"> ☰ </div>
+            <a href="index.html"> Home</a>
+            <a href="cv.html">  Download CV</a> 
+            <a href="contact.html"> Contact</a>
+            <a href="about.html">About Me</a> 
+        </nav>
+    </div> <!-- Profile -->
+    <div class="profile-head"> <img src="assets/img/wilda.jpeg" alt="Foto Wilda">
+        <h1>Wilda Khamisah</h1>
+        <p>(Informatics Engineering | Backend Developer | Data Science Enthusiast | Data Analyst | Fast Learner |
+            Software Engineer)</p>
+    </div>
+    <hr style="width: 80%; margin: 20px auto; border: 1px solid #ddd;"> <!-- Overview -->
+    <div class="overview">
+        <h2>Overview</h2>
+        <p>Hi, I'm a fresh graduate in Informatics Engineering with a passion for backend development and data science.
+            Skilled in building secure and efficient backend systems, with additional experience in editing. Fast
+            learner, detail-oriented, and open to collaborative opportunities.</p>
+    </div> <!-- Skill & Pengalaman -->
+    <div class="container-box">
+        <div class="box">
+            <h3>Skill</h3>
+            <ul>
+                <li>HTML (Expert)</li>
+                <li>CSS (Beginner)</li>
+                <li>JavaScript (Beginner)</li>
+                <li>Back-end Development</li>
+                <li>Digital Marketing</li>
+                <li>Data Science</li>
+                <li>Data Analyst</li>
+            </ul>
+        </div>
+        <div class="box">
+            <h3>Pengalaman</h3>
+            <ul>
+                <li>CV Mediataman Web Indonesia</li>
+                <li>Digital Marketing - Manih Convection</li>
+                <li>Sistem Analyst - Minimarket Hikmah</li>
+            </ul>
+        </div>
+        <div class="box">
+            <h3>Pendidikan</h3>
+            <ul>
+                <li>Universitas Putra Indonesia YPTK Padang</li>
+                <li>Teknik Informatika</li>
+                <li>Fokus: Technopreneurship & Software Development</li>
+                <li>IPK 3.85 / 4.00</li>
+            </ul>
+        </div>
+    </div> <!-- Footer -->
+    <footer> CopyRight&copy; 2025 Wilda Khamisah </footer>
+
+    <script>
+        function toggleMenu(){
+            document.querySelector('#menu-burger').
+            classList.toggle('show');
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+container utk keseluruhan.
+
+
+
+d-flex = bagian fles, bagian kotak flexsibel
+ex :  
+-- <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex"> 
+-- justify-content-around">  (utk melihat pergesarannya seperti apa).
+jadi = <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex justify-content-around">   
+
+bgian :
+<div class="d-flex justify-content-start">...</div>
+<div class="d-flex justify-content-end">...</div>
+<div class="d-flex justify-content-center">...</div>
+<div class="d-flex justify-content-between">...</div>
+<div class="d-flex justify-content-around">...</div>
+<div class="d-flex justify-content-evenly">...</div>      
+
+
+
+
+==========================================
+me-5 me-170" . jika lebih prioritas me-170 maka di css dikasih !important
+--
+.me-170{
+    margin-right: 170px !important;
+}
+--
+solid = garis pada css
+---border-bottom: 3px solid #000;(utk membuat garis ketika ditekan muncul garis)
+
+========================
+font-weight (ketebalan tulisan)
+bisa bolder/500
+
+
+
+======================
+.menu{
+    padding: 10px 0;
+}
+mkasudnya padding 10px, kiri kananya mati (0)

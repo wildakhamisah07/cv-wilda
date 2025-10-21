@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me - Wilda Khamisah</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #97c0eb;
+            padding: 15px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: #fff;
+            margin: 0 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #1e2f97;
+        }
+
+        /* Contact Section */
+        .contact-container {
+            width: 400px;
+            margin: 80px auto;
+            text-align: left;
+            border: 1px solid #97c0eb;
+            padding: 30px;
+            border-radius: 10px;
+            background: #f9faff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-container h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 24px;
+            color: #2e3a8c;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #aaa;
+            border-radius: 6px;
+            font-size: 14px;
+            transition: 0.2s;
+        }
+
+        input[type="email"]:focus,
+        textarea:focus {
+            border-color: #5787ee;
+            outline: none;
+            box-shadow: 0 0 3px #97c0eb;
+        }
+
+        textarea {
+            height: 120px;
+            resize: none;
+        }
+
+        button {
+            display: block;
+            margin: 0 auto;
+            padding: 10px 30px;
+            border: none;
+            background-color: #97c0eb;
+            color: white;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #1e2f97;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 12px;
+            border-top: 1px solid #ccc;
+            font-size: 14px;
+            color: #fff;
+            background-color: #97c0eb;
+            font-family: Arial, Helvetica, sans-serif;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+            left: 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .contact-container {
+                width: 85%;
+                margin: 60px auto;
+                padding: 20px;
+            }
+
+            .navbar a {
+                display: inline-block;
+                margin: 8px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="cv.html">Download CV</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About Me</a>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-container">
+        <h2>Contact Me</h2>
+        <form>
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Alamat email kamu..." required>
+
+            <label for="message">Pesan</label>
+            <textarea id="message" placeholder="Tulis pesan kamu di sini..." required></textarea>
+
+            <button type="submit">Kirim</button>
+        </form>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Wilda Khamisah
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download CV - Wilda Khamisah</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #dbe9ff, #f0f7ff);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #97c0eb;
+            padding: 15px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: #fff;
+            margin: 0 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #1e2f97;
+        }
+
+        /* Container */
+        .cv-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .cv-card {
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            width: 90%;
+            max-width: 600px;
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .cv-card h2 {
+            color: #1e2f97;
+            margin-bottom: 10px;
+        }
+
+        .cv-card p {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .btn-download {
+            display: inline-block;
+            background-color: #1e2f97;
+            color: #fff;
+            padding: 12px 30px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-download:hover {
+            background-color: #0056b3;
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            color: #333;
+            background-color: #f8f8f8;
+            border-top: 1px solid #ddd;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cv.html">Download CV</a>
+            <a href="contact.html">Contact</a>
+            <a href="about.html">About Me</a>
+        </nav>
+    </div>
+
+    <!-- CV Section -->
+    <div class="cv-container">
+        <div class="cv-card">
+            <h2>📄 Download CV Wilda Khamisah</h2>
+            <p>Silakan unduh CV dan portofolio aku di bawah ini ya, Bapak/Ibu HRD 💼</p>
+
+            <a class="btn-download"
+                href="https://drive.google.com/file/d/1bFUyLDVFxClMi0btQC449OfDs7ePo3uF/view?usp=drive_link"
+                target="_blank">
+                📥 Download CV
+            </a>
+
+            <br><br>
+
+            <a class="btn-download"
+                href="https://drive.google.com/file/d/1UPAasAYUKNm4HAP1Uv_3XSzdKuj-OmxL/view?usp=drive_link"
+                target="_blank" style="background-color: #4b9cd3;">
+                🌐 Lihat Portofolio
+            </a>
+
+            <br><br>
+            <p style="margin-top: 10px; color: #444;">Semoga diterima kerjaaa yaaa... biar dapat cuan 💰😄</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Wilda Khamisah
+    </footer>
+</body>
+
+</html>
